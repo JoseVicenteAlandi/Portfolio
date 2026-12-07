@@ -3,149 +3,230 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio Jose Vicente - Inicio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jose Vicente Alandí · Desarrollador Web Full-Stack</title>
+    <meta name="description" content="Portfolio de Jose Vicente Alandí, desarrollador web full-stack (Symfony, PHP, Angular). Proyectos, experiencia y contacto.">
+    <meta property="og:title" content="Jose Vicente Alandí · Desarrollador Web Full-Stack">
+    <meta property="og:description" content="Symfony, PHP, Angular y apps móviles. Mira mis proyectos.">
+    <meta property="og:image" content="https://jvalandi.es/fotos/carsmeeting.jpg">
+    <meta property="og:url" content="https://jvalandi.es/">
+    <link rel="alternate" hreflang="en" href="https://jvalandi.es/indexIngles.html">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="icon" type="image/jpeg" href="fotos/Logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fotos/favicon.ico">
 </head>
 
 <body>
 
-    <nav class="navbar navbar-dark">
+    <nav class="navbar navbar-expand-md navbar-dark navbar-site sticky-top">
         <div class="container">
-            <div class="navbar-logo text-center">
-                <a href="index.html">
-                    <img class="logo" src="fotos/Logo.jpg" width="100" height="100" class="d-block mx-auto">
-                </a>
-                <div class="idiomas">
-                    <a class="español" href="index.html"><img class="español me-1" src="fotos/español.jpg"></a> 
-                    <a class="ingles" href="indexIngles.html"><img class="ingles" src="fotos/ingles.jpg" ></a>
-                </div>
-            </div>
-
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuNav">
+            <a class="navbar-brand" href="index.html">
+                <img src="fotos/Logo.jpg" alt="Logo JVA"> Jose Vicente Alandí
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+                aria-controls="menuNav" aria-expanded="false" aria-label="Abrir menú">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
-            <div class="collapse navbar-collapse" id="menuNav">
-                <ul class="navbar-nav text-center">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+                <ul class="navbar-nav align-items-md-center">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
                     <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
                 </ul>
+                <div class="lang-switch">
+                    <a class="active" href="index.html" aria-current="true">ES</a>
+                    <a href="indexIngles.html" hreflang="en">EN</a>
+                </div>
             </div>
         </div>
     </nav>
 
-    <div class="container">
-        <header class="jumbotron">
-            <h1 class="display-4">Jose Vicente Alandí</h1>
-            <p class="lead">Diseño y creación de productos digitales: Creatividad e Innovación.</p>
-            <p>Alumno de 2º de DAW - Especialista en Interfaces Web.</p>
-        </header>
-
-        <div class="row mt-5 row-cards">
-
-            <div class="col-md-4 mb-4">
-                <div class="card card-daw">
-                    <img src="fotos/pearson.png" class="card-img">
-                    <div class="card-body text-center">
-                        <h5 class="titulos">B2 Pearson</h5>
-                        <p>Certificación oficial de Pearson que acredita un nivel B2. Capacidad para comunicarme con fluidez en entornos profesionales, comprender textos complejos y redactar informes detallados.</p>
-
-                        <div class="collapse" id="infoPHP">
-                            <div class="mt-3">
-                                <hr>
-                                <p><b>Habilidades: </b>Comprensión auditiva y lectura avanzada, gramática técnica y expresión oral fluida.
-                                <br><b>Marco de Referencia: </b>Equivalente al nivel B2 del Marco Común Europeo de Referencia para las lenguas (MCER).
-                                <br><b>Enfoque: </b>Preparado para trabajar en equipos internacionales y documentación técnica en inglés.</p>
-                            </div>
-                        </div>
-                        <button class="button btn-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#infoPHP">
-                            +
-                        </button>
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="hero-eyebrow">Desarrollador Web Full-Stack</span>
+                    <h1>Hola, soy <span class="accent">Jose Vicente</span>.<br>Creo productos digitales de principio a fin.</h1>
+                    <p class="lead mt-4">Estudiante de 2º de DAW especializado en interfaces web. Diseño APIs con
+                        Symfony, construyo frontends con Angular y llevo las ideas hasta producción con Docker.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="proyectos.html" class="btn-main text-decoration-none">Ver proyectos <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        <a href="contacto.html" class="btn-ghost text-decoration-none">Contactar</a>
+                    </div>
+                    <div class="chips mt-5">
+                        <span class="chip"><i class="fa-brands fa-php"></i> PHP 8</span>
+                        <span class="chip"><i class="fa-brands fa-symfony"></i> Symfony</span>
+                        <span class="chip"><i class="fa-brands fa-angular"></i> Angular</span>
+                        <span class="chip"><i class="fa-brands fa-js"></i> TypeScript</span>
+                        <span class="chip"><i class="fa-solid fa-database"></i> MySQL / PostgreSQL</span>
+                        <span class="chip"><i class="fa-brands fa-docker"></i> Docker</span>
+                        <span class="chip"><i class="fa-brands fa-android"></i> Android</span>
+                        <span class="chip"><i class="fa-brands fa-git-alt"></i> Git</span>
                     </div>
                 </div>
-            </div>
-
-            <div class="col-md-4 mb-4">
-                <div class="card card-daw">
-                    <img src="fotos/symfony.png" class="card-img">
-                    <div class="card-body text-center">
-                        <h5 class="titulos">Desarrollo de backend</h5>
-                        <p>Especialista en la creación de aplicaciones escalables y APIs REST robustas utilizando arquitectura MVC.</p>
-
-                        <div class="collapse" id="infoJS">
-                            <div class="mt-3">
-                                <hr>
-                                <p>Desarrollo con PHP 8+ y Symfony Framework.
-                                <br>Gestión de bases de datos con Doctrine ORM y MySQL.</p>
-                            </div>
-                        </div>
-                        <button class="button btn-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#infoJS">
-                            +
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4 mb-4">
-                <div class="card card-daw">
-                    <img src="fotos/angular.png" class="card-img">
-                    <div class="card-body text-center">
-                        <h5 class="titulos">Desarrollo de frontend</h5>
-                        <p>Creación de Aplicaciones dinámicas y reactivas con una experiencia de usuario optimizada.</p>
-
-                        <div class="collapse" id="infoHTML">
-                            <div class="mt-3">
-                                <hr>
-                                <p>Desarrollo de componentes y servicios con Angular y TypeScript.
-                                <br>Consumo de APIs externas y manejo de estados.
-                                <br>Programación reactiva con JS.</p>
-                            </div>
-                        </div>
-                        <button class="button btn-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#infoHTML">
-                            +
-                        </button>
-                    </div>
+                <div class="col-lg-5 text-center d-none d-lg-block">
+                    <img src="fotos/Logo.jpg" class="hero-logo" alt="Logo de Jose Vicente Alandí">
                 </div>
             </div>
         </div>
-    </div>
+    </header>
+
+    <main>
+        <!-- Lo que hago -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Lo que hago</h2>
+                <p class="section-sub reveal">Me muevo cómodo en todas las capas de una aplicación web: desde la base de
+                    datos hasta la interfaz que usa la gente.</p>
+
+                <div class="row g-4">
+                    <div class="col-md-4 reveal">
+                        <div class="card-daw p-4">
+                            <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+                            <h5>Desarrollo backend</h5>
+                            <p class="text-muted-2">Aplicaciones escalables y APIs REST robustas con arquitectura MVC.</p>
+                            <ul class="skill-list">
+                                <li>PHP 8+ y Symfony 7 (API Platform)</li>
+                                <li>Doctrine ORM, MySQL y PostgreSQL</li>
+                                <li>Autenticación JWT y tiempo real con Mercure</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <div class="card-daw p-4">
+                            <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h5>Desarrollo frontend</h5>
+                            <p class="text-muted-2">Aplicaciones dinámicas y reactivas con una experiencia de usuario cuidada.</p>
+                            <ul class="skill-list">
+                                <li>Angular moderno (standalone, signals) y TypeScript</li>
+                                <li>Ionic + Capacitor para PWA y móvil</li>
+                                <li>HTML, CSS, Bootstrap y diseño responsive</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <div class="card-daw p-4">
+                            <div class="skill-icon"><i class="fa-solid fa-language"></i></div>
+                            <h5>Inglés B2 · Pearson</h5>
+                            <p class="text-muted-2">Certificación oficial que acredita un nivel B2 del MCER.</p>
+                            <ul class="skill-list">
+                                <li>Comprensión y lectura avanzada</li>
+                                <li>Documentación técnica en inglés</li>
+                                <li>Preparado para equipos internacionales</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-daw mt-5 reveal">
+                    <div class="row g-0">
+                        <div class="col-6 col-md-3 stat"><strong>7</strong><span>proyectos</span></div>
+                        <div class="col-6 col-md-3 stat"><strong>4</strong><span>minijuegos en tiempo real</span></div>
+                        <div class="col-6 col-md-3 stat"><strong>3</strong><span>plataformas: web, PWA, Android</span></div>
+                        <div class="col-6 col-md-3 stat"><strong>B2</strong><span>inglés certificado</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos destacados -->
+        <section class="section pt-0">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+                    <div>
+                        <h2 class="section-title reveal">Proyectos destacados</h2>
+                        <p class="section-sub mb-0 reveal">Lo último que he construido, de la idea al despliegue.</p>
+                    </div>
+                    <a href="proyectos.html" class="fw-semibold text-decoration-none">Ver todos <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <a href="proyectos.html#carsmeeting" class="text-decoration-none text-reset">
+                            <div class="card-daw">
+                                <img src="fotos/carsmeeting.jpg" class="project-cover" alt="Capturas de la app Cars Meeting">
+                                <div class="project-body">
+                                    <h5>Cars Meeting</h5>
+                                    <p>PWA para quedadas de coches legales con asistencia verificada por GPS y recompensas.</p>
+                                    <div class="chips"><span class="tag">Symfony</span><span class="tag">Angular</span><span class="tag">Ionic</span></div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <a href="proyectos.html#memade" class="text-decoration-none text-reset">
+                            <div class="card-daw">
+                                <img src="fotos/memade.jpg" class="project-cover" alt="Portada del juego ME·MADE in Spain">
+                                <div class="project-body">
+                                    <h5>ME·MADE in Spain</h5>
+                                    <p>Juego multijugador de memes y frases míticas de España, con salas en tiempo real.</p>
+                                    <div class="chips"><span class="tag">Symfony</span><span class="tag">Mercure</span><span class="tag">Angular</span></div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <a href="proyectos.html#saltaanuncios" class="text-decoration-none text-reset">
+                            <div class="card-daw">
+                                <img src="fotos/saltaanuncios.jpg" class="project-cover" alt="Esquema de funcionamiento de SaltaAnuncios">
+                                <div class="project-body">
+                                    <h5>SaltaAnuncios</h5>
+                                    <p>App Android nativa que automatiza el sistema a partir de la sesión multimedia.</p>
+                                    <div class="chips"><span class="tag">Android</span><span class="tag">Java</span></div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="container">
+            <div class="cta-band reveal d-md-flex justify-content-between align-items-center">
+                <div>
+                    <h2 class="mb-2">¿Tienes un proyecto en mente?</h2>
+                    <p class="mb-md-0">Estoy abierto a prácticas, colaboraciones y nuevas oportunidades.</p>
+                </div>
+                <a href="contacto.html" class="btn btn-light">Hablemos <i class="fa-solid fa-paper-plane ms-1"></i></a>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
-            <div class="row">
-                <h6>Mi ubicación</h6>
-                <div class="col-md-3"><iframe
-                        src="https://www.google.com/maps/embed?pb=!4v1768846888010!6m8!1m7!1skQg-E4gC7XzQVpQqc0TADw!2m2!1d39.36407735069756!2d-0.4673625369502804!3f166.46182853233287!4f0!5f0.7820865974627469"
-                        width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-                <div class="col-md-3">
-                    <h6>Redes Sociales</h6>
-                    <p><a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/"
-                            class="text-white text-decoration-none"><span class="fa-brands fa-linkedin me-2"></span>
-                            LinkedIn</a></p>
-                    <p><a href="https://www.instagram.com/uche_21/" class="text-white text-decoration-none"><span
-                                class="fa-brands fa-instagram me-2"></span> Instagram</a></p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="fotos/Logo.jpg" class="footer-logo mb-3" alt="Logo JVA">
+                    <p>Desarrollador web full-stack. Diseño y creación de productos digitales: creatividad e innovación.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6>Navegación</h6>
+                    <p class="mb-1"><a href="index.html">Inicio</a></p>
+                    <p class="mb-1"><a href="proyectos.html">Proyectos</a></p>
+                    <p class="mb-1"><a href="contacto.html">Contacto</a></p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>Contacto</h6>
+                    <p class="mb-1"><a href="mailto:josevicentealandi@gmail.com"><i class="fa-solid fa-envelope me-2"></i>Email</a></p>
+                    <p class="mb-1"><a href="tel:+34622418789"><i class="fa-solid fa-phone me-2"></i>622 41 87 89</a></p>
                 </div>
                 <div class="col-md-3">
-                    <h6>Email</h6>
-                    <p><span class="fa-solid fa-envelope me-2"></span> josevicentealandi@gmail.com</p>
-                    <h6>Telf.</h6>
-                    <p><span class="fa-solid fa-phone me-2"></span> 622 41 87 89</p>
-                </div>
-                <div class="col-md-3 text-center">
-                    <img src="fotos/Logo.jpg" width="100">
-                    <p>© 2026 Jose Vicente Alandí. Todos los derechos reservados.</p>
+                    <h6>Redes</h6>
+                    <div class="social">
+                        <a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/JoseVicenteAlandi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/uche_21/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
                 </div>
             </div>
+            <div class="footer-bottom text-center">© <span data-year>2026</span> Jose Vicente Alandí. Todos los derechos reservados.</div>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
 </body>
 
 </html>

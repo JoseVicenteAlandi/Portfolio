@@ -1,132 +1,155 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio Jose Vicente - Contáctame</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto · Jose Vicente Alandí</title>
+    <meta name="description" content="Contacta con Jose Vicente Alandí, desarrollador web full-stack.">
+    <link rel="alternate" hreflang="en" href="https://jvalandi.es/contactoIngles.html">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="icon" type="image/jpeg" href="fotos/Logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fotos/favicon.ico">
 </head>
-<body>
-    <nav class="navbar navbar-dark">
-        <div class="container">
-            <div class="navbar-logo text-center">
-                <a href="index.html">
-                    <img class="logo" src="fotos/Logo.jpg" width="100" height="100" class="d-block mx-auto">
-                </a>
-                <div class="idiomas">
-                    <a class="español" href="contacto.html"><img class="español me-1" src="fotos/español.jpg"></a> 
-                    <a class="ingles" href="contactoIngles.html"><img class="ingles" src="fotos/ingles.jpg" ></a>
-                </div>
-            </div>
 
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuNav">
+<body>
+
+    <nav class="navbar navbar-expand-md navbar-dark navbar-site sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="fotos/Logo.jpg" alt="Logo JVA"> Jose Vicente Alandí
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+                aria-controls="menuNav" aria-expanded="false" aria-label="Abrir menú">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
-            <div class="collapse navbar-collapse" id="menuNav">
-                <ul class="navbar-nav text-center">
+            <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+                <ul class="navbar-nav align-items-md-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
                 </ul>
+                <div class="lang-switch">
+                    <a class="active" href="contacto.html" aria-current="true">ES</a>
+                    <a href="contactoIngles.html" hreflang="en">EN</a>
+                </div>
             </div>
         </div>
     </nav>
 
-    <div class="container mt-5">
-        <div class="row justify-content-center">
-            <div class="col-md-8 p-5 bg-white border shadow-sm">
-                <h2 class="titulos">Sobre mi</h2>
-                <p>Soy Jose Vicente Alandí, futuro desarrollador web. Este portfolio muestra mi dominio de las herramientas vistas en el ciclo de DAW.</p>
-                <hr>
-                <h4 class="mb-3">Formulario de Contacto</h4>
+    <header class="page-header">
+        <div class="container">
+            <span class="hero-eyebrow">Contacto</span>
+            <h1>Hablemos</h1>
+            <p class="mb-0">¿Una oferta de prácticas, un proyecto o simplemente una pregunta? Escríbeme y te respondo
+                lo antes posible.</p>
+        </div>
+    </header>
 
-                <!-- Mensaje de éxito (oculto por defecto) -->
-                <div id="mensajeExito" class="alert alert-success d-none" role="alert">
-                    ✅ ¡Mensaje enviado correctamente! Me pondré en contacto contigo pronto.
+    <main class="section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 reveal">
+                    <div class="contact-card">
+                        <h4 class="mb-3">Sobre mí</h4>
+                        <p class="text-muted-2">Soy Jose Vicente Alandí, estudiante de 2º de DAW y desarrollador web
+                            full-stack. Me gusta llevar las ideas de principio a fin: diseñar la API, construir la
+                            interfaz y desplegarla en un servidor real.</p>
+                        <hr class="my-4">
+                        <a class="contact-item" href="mailto:josevicentealandi@gmail.com">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span><small>Email</small>josevicentealandi@gmail.com</span>
+                        </a>
+                        <a class="contact-item" href="tel:+34622418789">
+                            <i class="fa-solid fa-phone"></i>
+                            <span><small>Teléfono</small>622 41 87 89</span>
+                        </a>
+                        <a class="contact-item" href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <span><small>LinkedIn</small>Jose Vicente Alandí Belenguer</span>
+                        </a>
+                        <a class="contact-item" href="https://github.com/JoseVicenteAlandi" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i>
+                            <span><small>GitHub</small>JoseVicenteAlandi</span>
+                        </a>
+                        <h6 class="mt-4 mb-2 titulos">Mi ubicación</h6>
+                        <iframe class="map-frame" title="Mi ubicación"
+                            src="https://www.google.com/maps/embed?pb=!4v1768846888010!6m8!1m7!1skQg-E4gC7XzQVpQqc0TADw!2m2!1d39.36407735069756!2d-0.4673625369502804!3f166.46182853233287!4f0!5f0.7820865974627469"
+                            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
                 </div>
 
-                <form id="formContacto" action="https://formspree.io/f/mgopwddd" method="POST">
-                    <div class="mb-3">
-                        <label for="nombre" class="form-label">Nombre:</label>
-                        <input type="text" id="nombre" name="nombre" class="form-control" required>
+                <div class="col-lg-7 reveal">
+                    <div class="contact-card">
+                        <h4 class="mb-4">Formulario de contacto</h4>
+
+                        <div id="mensajeExito" class="alert alert-success d-none" role="alert">
+                            <i class="fa-solid fa-circle-check me-2"></i>¡Mensaje enviado correctamente! Me pondré en contacto contigo pronto.
+                        </div>
+
+                        <form id="formContacto" action="https://formspree.io/f/mgopwddd" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label">Nombre</label>
+                                    <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Tu correo electrónico</label>
+                                    <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="asunto" class="form-label">Asunto</label>
+                                    <input type="text" id="asunto" name="asunto" class="form-control" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label">Mensaje</label>
+                                    <textarea id="mensaje" name="mensaje" class="form-control" rows="6" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" id="btnEnviar" class="btn-main w-100">Enviar mensaje</button>
+                                </div>
+                            </div>
+                        </form>
                     </div>
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Tu Correo Electrónico:</label>
-                        <input type="email" id="email" name="email" class="form-control" required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="text" class="form-label">Asunto:</label>
-                        <input type="text" id="text" name="asunto" class="form-control" required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="motivo" class="form-label">Mensaje:</label>
-                        <textarea id="motivo" name="mensaje" class="form-control" rows="3"></textarea>
-                    </div>
-                    <button type="submit" id="btnEnviar" class="btn btn-primary w-100" style="background-color: #007BFF;">ENVIAR</button>
-                </form>
+                </div>
             </div>
         </div>
-    </div>
+    </main>
 
     <footer>
         <div class="container">
-            <div class="row">
-                <h6>Mi ubicación</h6>
-                <div class="col-md-3"><iframe
-                        src="https://www.google.com/maps/embed?pb=!4v1768846888010!6m8!1m7!1skQg-E4gC7XzQVpQqc0TADw!2m2!1d39.36407735069756!2d-0.4673625369502804!3f166.46182853233287!4f0!5f0.7820865974627469"
-                        width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-                <div class="col-md-3">
-                    <h6>Redes Sociales</h6>
-                    <p><a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/" class="text-white text-decoration-none"><span class="fa-brands fa-linkedin me-2"></span> LinkedIn</a></p>
-                    <p><a href="https://www.instagram.com/uche_21/" class="text-white text-decoration-none"><span class="fa-brands fa-instagram me-2"></span> Instagram</a></p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="fotos/Logo.jpg" class="footer-logo mb-3" alt="Logo JVA">
+                    <p>Desarrollador web full-stack. Diseño y creación de productos digitales: creatividad e innovación.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6>Navegación</h6>
+                    <p class="mb-1"><a href="index.html">Inicio</a></p>
+                    <p class="mb-1"><a href="proyectos.html">Proyectos</a></p>
+                    <p class="mb-1"><a href="contacto.html">Contacto</a></p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>Contacto</h6>
+                    <p class="mb-1"><a href="mailto:josevicentealandi@gmail.com"><i class="fa-solid fa-envelope me-2"></i>Email</a></p>
+                    <p class="mb-1"><a href="tel:+34622418789"><i class="fa-solid fa-phone me-2"></i>622 41 87 89</a></p>
                 </div>
                 <div class="col-md-3">
-                    <h6>Email</h6>
-                    <p><span class="fa-solid fa-envelope me-2"></span> josevicentealandi@gmail.com</p>
-                    <h6>Telf.</h6>
-                    <p><span class="fa-solid fa-phone me-2"></span> 622 41 87 89</p>
-                </div>
-                <div class="col-md-3 text-center">
-                    <img src="fotos/Logo.jpg" width="100">
-                    <p>© 2026 Jose Vicente Alandí. Todos los derechos reservados.</p>
+                    <h6>Redes</h6>
+                    <div class="social">
+                        <a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/JoseVicenteAlandi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/uche_21/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
                 </div>
             </div>
+            <div class="footer-bottom text-center">© <span data-year>2026</span> Jose Vicente Alandí. Todos los derechos reservados.</div>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        const form = document.getElementById('formContacto');
-        const mensajeExito = document.getElementById('mensajeExito');
-        const btnEnviar = document.getElementById('btnEnviar');
-
-        form.addEventListener('submit', async function(e) {
-            e.preventDefault();
-            btnEnviar.disabled = true;
-            btnEnviar.textContent = 'Enviando...';
-
-            const data = new FormData(form);
-            const response = await fetch(form.action, {
-                method: 'POST',
-                body: data,
-                headers: { 'Accept': 'application/json' }
-            });
-
-            if (response.ok) {
-                form.reset();
-                form.classList.add('d-none');
-                mensajeExito.classList.remove('d-none');
-            } else {
-                btnEnviar.disabled = false;
-                btnEnviar.textContent = 'ENVIAR';
-                alert('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo.');
-            }
-        });
-    </script>
+    <script src="main.js"></script>
 </body>
+
 </html>
