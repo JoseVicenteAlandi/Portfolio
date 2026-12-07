@@ -3,139 +3,155 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio Jose Vicente - Projects</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects · Jose Vicente Alandí</title>
+    <meta name="description" content="Projects by Jose Vicente Alandí: Cars Meeting, ME·MADE in Spain, SaltaAnuncios, FitGestión, Adam Optical and more.">
+    <link rel="alternate" hreflang="es" href="https://jvalandi.es/proyectos.html">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="icon" type="image/jpeg" href="fotos/Logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fotos/favicon.ico">
 </head>
 
 <body>
 
-    <nav class="navbar navbar-dark">
+    <nav class="navbar navbar-expand-md navbar-dark navbar-site sticky-top">
         <div class="container">
-            <div class="navbar-logo text-center">
-                <a href="indexIngles.html">
-                    <img class="logo" src="fotos/Logo.jpg" width="100" height="100" class="d-block mx-auto">
-                </a>
-                <div class="idiomas">
-                    <a class="español" href="proyectos.html"><img class="español me-1" src="fotos/español.jpg"></a>
-                    <a class="ingles" href="proyectosIngles.html"><img class="ingles" src="fotos/ingles.jpg"></a>
-                </div>
-            </div>
-
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuNav">
+            <a class="navbar-brand" href="indexIngles.html">
+                <img src="fotos/Logo.jpg" alt="JVA logo"> Jose Vicente Alandí
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+                aria-controls="menuNav" aria-expanded="false" aria-label="Open menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
-            <div class="collapse navbar-collapse" id="menuNav">
-                <ul class="navbar-nav text-center">
+            <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+                <ul class="navbar-nav align-items-md-center">
                     <li class="nav-item"><a class="nav-link" href="indexIngles.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="proyectosIngles.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="proyectosIngles.html">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="contactoIngles.html">Contact</a></li>
                 </ul>
+                <div class="lang-switch">
+                    <a href="proyectos.html" hreflang="es">ES</a>
+                    <a class="active" href="proyectosIngles.html" aria-current="true">EN</a>
+                </div>
             </div>
         </div>
     </nav>
 
-    <main>
+    <header class="page-header">
         <div class="container">
-            <header class="carrousel">
-                <header class="carrousel-container mt-4">
-                    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
-                                class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-                                aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-                                aria-label="Slide 3"></button>
-                        </div>
-                        <div class="carousel-inner shadow-lg rounded">
-                            <div class="carousel-item active">
-                                <img src="fotos/php.jpg" class="d-block w-100 img-carousel" alt="PHP Project">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5 class="bg-dark d-inline-block px-2">Backend Development</h5>
-                                    <p class="bg-dark d-inline-block px-2">Specialist in robust architectures with PHP.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="fotos/js.jpg" class="d-block w-100 img-carousel" alt="JavaScript Project">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5 class="bg-dark d-inline-block px-2">Interactivity with JS</h5>
-                                    <p class="bg-dark d-inline-block px-2">Dynamic interfaces and user experience.</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="fotos/htmlycss.jpg" class="d-block w-100 img-carousel" alt="HTML and CSS">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5 class="bg-dark d-inline-block px-2">Professional Layout</h5>
-                                    <p class="bg-dark d-inline-block px-2">Adaptable and modern designs with Bootstrap.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </header>
-            </header>
+            <span class="hero-eyebrow">Portfolio</span>
+            <h1>Projects</h1>
+            <p class="mb-0">From DAW coursework to complete applications with backend, frontend, real-time features
+                and server deployment.</p>
+        </div>
+    </header>
 
-            <div class="row mt-5">
+    <main class="section">
+        <div class="container">
 
-                <div class="col-md-5 offset-md-1 mb-4">
-                    <div class="card card-daw">
-                        <img src="fotos/Flolabs.png" class="card-img">
-                        <div class="card-body text-center">
-                            <h5 class="titulos">Flolabs</h5>
-                            <p>Connecting ideas, creating solutions.</p>
-                            <button class="button" data-bs-toggle="modal" data-bs-target="#modalFlolabs">See
-                                more</button>
+            <div class="d-flex flex-wrap gap-2 mb-5" role="group" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web apps</button>
+                <button class="filter-btn" data-filter="movil">Mobile</button>
+                <button class="filter-btn" data-filter="daw">DAW coursework</button>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Cars Meeting -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web movil" id="carsmeeting">
+                    <div class="card-daw d-flex flex-column position-relative">
+                        <span class="badge-new">New</span>
+                        <img src="fotos/carsmeeting.jpg" class="project-cover" alt="Screenshots of the Cars Meeting app">
+                        <div class="project-body flex-grow-1">
+                            <h5>Cars Meeting</h5>
+                            <p>PWA for organising legal car meets, with GPS-verified attendance, levels, badges and
+                                avatar skins.</p>
+                            <div class="chips mb-3"><span class="tag">Symfony</span><span class="tag">API Platform</span><span class="tag">Angular</span><span class="tag">Ionic</span><span class="tag">PostgreSQL</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-carsmeeting">View details</button>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-5 mb-4">
-                    <div class="card card-daw">
-                        <img src="fotos/Intercultural.jpg" class="card-img">
-                        <div class="card-body text-center">
-                            <h5 class="titulos">Intercultural Project</h5>
-                            <p>Cultural and Digital Exchange.</p>
-                            <button class="button" data-bs-toggle="modal" data-bs-target="#modalIntercultural">See
-                                more</button>
+                <!-- ME·MADE in Spain -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web" id="memade">
+                    <div class="card-daw d-flex flex-column position-relative">
+                        <span class="badge-new">New</span>
+                        <img src="fotos/memade.jpg" class="project-cover" alt="ME·MADE in Spain home screen">
+                        <div class="project-body flex-grow-1">
+                            <h5>ME·MADE in Spain</h5>
+                            <p>Web game about Spain's most iconic memes, quotes and moments: four minigames, solo or with
+                                friends in real-time rooms.</p>
+                            <div class="chips mb-3"><span class="tag">Symfony</span><span class="tag">Mercure</span><span class="tag">Angular</span><span class="tag">Docker</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-memade">View details</button>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-5 offset-md-1 mb-4">
-                    <div class="card card-daw">
-                        <img src="fotos/Optica.png" class="card-img">
-                        <div class="card-body text-center">
-                            <h5 class="titulos">Adam Optical</h5>
-                            <p>Visual and functional consistency for digital platforms.</p>
-                            <button class="button" data-bs-toggle="modal" data-bs-target="#modalAdam">See more</button>
+                <!-- SaltaAnuncios -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="movil" id="saltaanuncios">
+                    <div class="card-daw d-flex flex-column position-relative">
+                        <span class="badge-new">New</span>
+                        <img src="fotos/saltaanuncios.jpg" class="project-cover" alt="How SaltaAnuncios works">
+                        <div class="project-body flex-grow-1">
+                            <h5>SaltaAnuncios</h5>
+                            <p>Native Android app that detects ads in the media session, restarts the player and takes
+                                you back to the app you were using.</p>
+                            <div class="chips mb-3"><span class="tag">Android</span><span class="tag">Java</span><span class="tag">Shizuku</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-saltaanuncios">View details</button>
                         </div>
                     </div>
                 </div>
 
-                <div class="col-md-5 mb-4">
-                    <div class="card card-daw">
-                        <img src="fotos/fitgestion.jpg" class="card-img">
-                        <div class="card-body text-center">
-                            <h5 class="titulos">FitGestión</h5>
-                            <p>Web application for gym monitoring.</p>
-                            <button class="button" data-bs-toggle="modal" data-bs-target="#modalFrameworks">See
-                                more</button>
+                <!-- FitGestión -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web daw" id="fitgestion">
+                    <div class="card-daw d-flex flex-column">
+                        <img src="fotos/fitgestion.jpg" class="project-cover logo dark" alt="FitGestión logo">
+                        <div class="project-body flex-grow-1">
+                            <h5>FitGestión</h5>
+                            <p>Web application for gym management and athlete tracking, with progress dashboards.</p>
+                            <div class="chips mb-3"><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-fitgestion">View details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Óptica Adam -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web daw" id="optica">
+                    <div class="card-daw d-flex flex-column">
+                        <img src="fotos/Optica.png" class="project-cover logo" alt="Adam Optical logo">
+                        <div class="project-body flex-grow-1">
+                            <h5>Adam Optical</h5>
+                            <p>Architecture, style guide and modular structure for an optician's web portal and catalogue.</p>
+                            <div class="chips mb-3"><span class="tag">Web design</span><span class="tag">HTML/CSS</span><span class="tag">Requirements</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-optica">View details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flolabs -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="daw" id="flolabs">
+                    <div class="card-daw d-flex flex-column">
+                        <img src="fotos/Flolabs.png" class="project-cover logo" alt="Flolabs logo">
+                        <div class="project-body flex-grow-1">
+                            <h5>Flolabs</h5>
+                            <p>IT consulting company project: connecting ideas, creating solutions.</p>
+                            <div class="chips mb-3"><span class="tag">Consulting</span><span class="tag">Networking</span><span class="tag">Marketing</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-flolabs">View details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intercultural -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="daw" id="intercultural">
+                    <div class="card-daw d-flex flex-column">
+                        <img src="fotos/Intercultural.jpg" class="project-cover" alt="Flags of Spain and the United States">
+                        <div class="project-body flex-grow-1">
+                            <h5>Intercultural Project</h5>
+                            <p>Cultural and digital exchange between students from Spain and the United States through a blog.</p>
+                            <div class="chips mb-3"><span class="tag">Blog</span><span class="tag">English</span><span class="tag">Collaboration</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-intercultural">View details</button>
                         </div>
                     </div>
                 </div>
@@ -143,101 +159,163 @@
             </div>
         </div>
 
+        <!-- ============ Modals ============ -->
 
-        <div class="modal fade" id="modalFlolabs" tabindex="-1" aria-hidden="true">
+        <div class="modal fade" id="modal-carsmeeting" tabindex="-1" aria-labelledby="t-carsmeeting" aria-hidden="true">
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content">
+                    <img src="fotos/carsmeeting.jpg" class="modal-cover" alt="">
                     <div class="modal-header">
-                        <h5 class="modal-title titulos">Flolabs - Technical Details</h5>
+                        <h5 class="modal-title titulos" id="t-carsmeeting">Cars Meeting</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body">
-                        <h6><b>Flolabs: Connecting ideas, creating solutions</b></h6>
-                        <p>A comprehensive IT consulting and solutions project specialized in technical issue resolution
-                            and
-                            infrastructure optimization. The project ranges from marketing plan design and social media
-                            presence to the implementation of secure network infrastructures for businesses.</p>
-                        <h6><b>Associated Documents</b></h6>
-                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e"
-                                target="_blank">Project Presentation</a></p>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <p>An app to publish car meets, sign up and attend. It launches as an <b>installable PWA</b>
+                            (opened from an Instagram or WhatsApp link, no app stores) and is ready to be packaged as a
+                            native Android and iOS app with Capacitor.</p>
+                        <h6>Features</h6>
+                        <ul>
+                            <li><b>Verified attendance</b> with a double GPS check, so stats actually mean something.</li>
+                            <li>Game-like progression: points, levels, badges, bronze/silver/gold masteries with titles and monthly challenges.</li>
+                            <li>Avatar skin shop (frames, backgrounds and number plates).</li>
+                            <li>Meet map with Leaflet + OpenStreetMap and theme filters (JDM, European, classics…).</li>
+                            <li>Legal meets only: permission declaration, moderator verification and reporting (EasyAdmin panel).</li>
+                            <li>SEO: sitemap, per-province landing pages and per-screen titles.</li>
+                        </ul>
+                        <h6>Tech stack</h6>
+                        <div class="chips"><span class="tag">Symfony 7</span><span class="tag">API Platform</span><span class="tag">JWT</span><span class="tag">PostgreSQL</span><span class="tag">EasyAdmin</span><span class="tag">Angular (signals)</span><span class="tag">Ionic</span><span class="tag">Capacitor</span><span class="tag">Leaflet</span><span class="tag">Docker</span></div></div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="modal fade" id="modalIntercultural" tabindex="-1" aria-hidden="true">
+        <div class="modal fade" id="modal-memade" tabindex="-1" aria-labelledby="t-memade" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <img src="fotos/memade.jpg" class="modal-cover" alt="">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-memade">ME·MADE in Spain</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>The game of Spain's most iconic memes, quotes and moments (pronounced <i>"meme-made in
+                            Spain"</i>). It's played from the phone's browser with no sign-up: the host creates a room
+                            and everyone else joins with a 5-letter code, a QR code or a link.</p>
+                        <h6>Minigames</h6>
+                        <ul>
+                            <li><b>Who said it?</b> Guess who said a famous quote: solo, co-op (3 shared lives) or competitive.</li>
+                            <li><b>Finish the quote:</b> one word is missing; accents, capitals and small typos are forgiven.</li>
+                            <li><b>Who is it?</b> A pixelated celebrity photo that gets sharper (8×8 → 64×64 blocks).</li>
+                            <li><b>Draw the meme:</b> one player draws and the others watch the strokes live and guess.</li>
+                        </ul>
+                        <h6>Technical highlights</h6>
+                        <ul>
+                            <li>Real-time sync between players with <b>Mercure</b>.</li>
+                            <li>Speed and streak-based scoring, personal records and an end-of-game review.</li>
+                            <li>Tests with Vitest and PHPUnit; deployed with Docker Compose on a VPS.</li>
+                        </ul>
+                        <h6>Tech stack</h6>
+                        <div class="chips"><span class="tag">Symfony 7</span><span class="tag">Doctrine</span><span class="tag">Mercure</span><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">Vitest</span><span class="tag">Docker</span></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-saltaanuncios" tabindex="-1" aria-labelledby="t-saltaanuncios" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <img src="fotos/saltaanuncios.jpg" class="modal-cover" alt="">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-saltaanuncios">SaltaAnuncios</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Personal learning project on Android system APIs, tested on a Pixel 8a. It detects when the
+                            music app plays an ad, force-stops it, reopens it, resumes the song and takes you back to the
+                            app you were using (Waze, Maps…).</p>
+                        <h6>How it works</h6>
+                        <ul>
+                            <li>A <b>NotificationListenerService</b> reads the media session and a custom detector decides whether it's an ad.</li>
+                            <li>With <b>Shizuku</b> it restarts the app through system commands (works with the screen locked).</li>
+                            <li>Without Shizuku, an <b>AccessibilityService</b> automates the app's settings screen.</li>
+                            <li>If neither is available, it mutes the ad until it ends.</li>
+                            <li>Built without Gradle: custom script using aapt, dx, zipalign and apksigner.</li>
+                        </ul>
+                        <h6>Tech stack</h6>
+                        <div class="chips"><span class="tag">Android</span><span class="tag">Java</span><span class="tag">Shizuku</span><span class="tag">Bash</span></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-fitgestion" tabindex="-1" aria-labelledby="t-fitgestion" aria-hidden="true">
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title titulos">Intercultural Project</h5>
+                        <h5 class="modal-title titulos" id="t-fitgestion">FitGestión: optimisation and analysis of sports data</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
-
                     <div class="modal-body">
-                        <h6><b>PLVS VLTRA Project: Cultural and Technological Exchange</b></h6>
+                        <p>A comprehensive platform designed for the efficient management of sports centres and
+                            personalised athlete tracking. The application centralises user management, training
+                            planning and progress visualisation through interactive dashboards.</p>
+                        <p>Application built entirely with PHP.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-optica" tabindex="-1" aria-labelledby="t-optica" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-optica">Web architecture and structuring for Adam Optical</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Design of a modular structure for a web portal and product catalogue. The project is
+                            organised into horizontal blocks (header, content and footer) ensuring fluid and coherent
+                            navigation. It includes the normalisation of square iconography (1:1) based on W3Schools to
+                            keep a clean, readable look on any device.</p>
+                        <h6>Style guide and documentation</h6>
+                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e" target="_blank" rel="noopener">Software requirements analysis <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-flolabs" tabindex="-1" aria-labelledby="t-flolabs" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-flolabs">Flolabs: connecting ideas, creating solutions</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>A comprehensive IT consulting and solutions project specialised in technical issue
+                            resolution and infrastructure optimisation. It ranges from marketing plan design and social
+                            media presence to the implementation of secure network infrastructures for businesses.</p>
+                        <h6>Associated documents</h6>
+                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e" target="_blank" rel="noopener">Project presentation <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-intercultural" tabindex="-1" aria-labelledby="t-intercultural" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-intercultural">PLVS VLTRA Project: cultural and technological exchange</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
                         <p>An international collaboration initiative designed to foster cultural exchange between
-                            students
-                            from Spain and the United States. The project integrates language learning with IT through
-                            the
-                            creation of a digital blog exploring traditions and customs.</p>
-                        <h6><b>Associated Documents</b></h6>
-                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e"
-                                target="_blank">Project Presentation</a></p>
+                            students from Spain and the United States. The project combines language learning with IT
+                            through a digital blog exploring traditions and customs.</p>
+                        <h6>Associated documents</h6>
+                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e" target="_blank" rel="noopener">Project presentation <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></p>
                     </div>
-
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal fade" id="modalAdam" tabindex="-1" aria-hidden="true">
-            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title titulos">Adam Optical</h5>
-                    </div>
-                    <div class="modal-body">
-                        <h6><b>Web Architecture and Structuring for Adam Optical</b></h6>
-                        <p>Design of a modular structure for a web portal and product catalog. The project is organized
-                            into
-                            horizontal blocks (header, content, and footer) ensuring fluid and coherent navigation. It
-                            includes the normalization of square iconography (1:1) based on W3Schools to maintain a
-                            clean
-                            and readable aesthetic on any device.</p>
-                        <h6><b>Style Guide // Documentation</b></h6>
-                        <p><a href="https://drive.google.com/drive/u/0/folders/1plr7Qcmdkk2oO0-CYljZcVkXDZM4pr5e"
-                                target="_blank">Software Requirements Analysis</a></p>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal fade" id="modalFrameworks" tabindex="-1" aria-hidden="true">
-            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h5 class="modal-title titulos">FitGestión</h5>
-                    </div>
-                    <div class="modal-body">
-                        <h6><b>FitGestión: Optimization and Analysis of Sports Data</b></h6>
-                        <p>A comprehensive platform designed for the efficient management of sports centers and
-                            personalized
-                            athlete tracking.
-
-                            The application allows for centralized user control, training planning, and progress
-                            visualization through interactive dashboards.<br>
-
-                            Application built entirely with PHP.</p>
-
-                    </div>
-                    <div class="modal-footer"><button type="button" class="btn btn-secondary"
-                            data-bs-dismiss="modal">Close</button></div>
                 </div>
             </div>
         </div>
@@ -245,35 +323,37 @@
 
     <footer>
         <div class="container">
-            <div class="row">
-                <h6>My ubication</h6>
-                <div class="col-md-3"><iframe
-                        src="https://www.google.com/maps/embed?pb=!4v1768846888010!6m8!1m7!1skQg-E4gC7XzQVpQqc0TADw!2m2!1d39.36407735069756!2d-0.4673625369502804!3f166.46182853233287!4f0!5f0.7820865974627469"
-                        width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-                <div class="col-md-3">
-                    <h6>Social Networks</h6>
-                    <p><a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/"
-                            class="text-white text-decoration-none"><span class="fa-brands fa-linkedin me-2"></span>
-                            LinkedIn</a></p>
-                    <p><a href="https://www.instagram.com/uche_21/" class="text-white text-decoration-none"><span
-                                class="fa-brands fa-instagram me-2"></span> Instagram</a></p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="fotos/Logo.jpg" class="footer-logo mb-3" alt="JVA logo">
+                    <p>Full-stack web developer. Designing and building digital products: creativity and innovation.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6>Navigation</h6>
+                    <p class="mb-1"><a href="indexIngles.html">Home</a></p>
+                    <p class="mb-1"><a href="proyectosIngles.html">Projects</a></p>
+                    <p class="mb-1"><a href="contactoIngles.html">Contact</a></p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>Contact</h6>
+                    <p class="mb-1"><a href="mailto:josevicentealandi@gmail.com"><i class="fa-solid fa-envelope me-2"></i>Email</a></p>
+                    <p class="mb-1"><a href="tel:+34622418789"><i class="fa-solid fa-phone me-2"></i>+34 622 41 87 89</a></p>
                 </div>
                 <div class="col-md-3">
-                    <h6>Email</h6>
-                    <p><span class="fa-solid fa-envelope me-2"></span> josevicentealandi@gmail.com</p>
-                    <h6>Telf.</h6>
-                    <p><span class="fa-solid fa-phone me-2"></span> 622 41 87 89</p>
-                </div>
-                <div class="col-md-3 text-center">
-                    <img src="fotos/Logo.jpg" width="100">
-                    <p>© 2026 Jose Vicente Alandí. All rights reserved.</p>
+                    <h6>Social</h6>
+                    <div class="social">
+                        <a href="https://www.linkedin.com/in/jose-vicente-alandi-belenguer-3b8415354/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/JoseVicenteAlandi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/uche_21/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
                 </div>
             </div>
+            <div class="footer-bottom text-center">© <span data-year>2026</span> Jose Vicente Alandí. All rights reserved.</div>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
 </body>
 
 </html>
