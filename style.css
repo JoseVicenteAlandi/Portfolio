@@ -371,12 +371,6 @@ a:hover { color: var(--navy-2); }
     box-shadow: 0 0 0 .2rem rgba(29, 124, 242, .15);
 }
 
-.map-frame {
-    width: 100%;
-    height: 220px;
-    border: 0;
-    border-radius: 12px;
-}
 
 /* ---------- Footer ---------- */
 footer {
@@ -426,4 +420,44 @@ footer .footer-logo { width: 56px; border-radius: 12px; }
 @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1; transform: none; transition: none; }
     html { scroll-behavior: auto; }
+}
+
+/* ---------- Experiencia ---------- */
+.exp-card {
+    display: flex;
+    gap: 1.4rem;
+    padding: 1.8rem;
+    align-items: flex-start;
+}
+
+.exp-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: #fff;
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+}
+
+.exp-company { font-weight: 600; color: var(--blue); }
+
+.exp-date {
+    font-size: .85rem;
+    font-weight: 600;
+    color: var(--navy);
+    background: #eaf2ff;
+    padding: .3rem .8rem;
+    border-radius: 999px;
+    height: fit-content;
+}
+
+.exp-meta { font-size: .9rem; color: var(--muted); }
+
+@media (max-width: 575.98px) {
+    .exp-card { flex-direction: column; }
+    .exp-date { margin-bottom: .6rem; }
 }
