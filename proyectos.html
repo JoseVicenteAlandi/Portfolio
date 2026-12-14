@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos · Jose Vicente Alandí</title>
-    <meta name="description" content="Proyectos de Jose Vicente Alandí: Cars Meeting, ME·MADE in Spain, SaltaAnuncios, FitGestión, Óptica Adam y más.">
+    <meta name="description" content="Proyectos de Jose Vicente Alandí: Guess the Mass, Cars Meeting, ME·MADE in Spain, SaltaAnuncios, FitGestión, Óptica Adam y más.">
     <link rel="alternate" hreflang="en" href="https://jvalandi.es/proyectosIngles.html">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -58,6 +58,20 @@
             </div>
 
             <div class="row g-4">
+
+                <!-- Guess the Mass -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web" id="guessthemass">
+                    <div class="card-daw d-flex flex-column position-relative">
+                        <span class="badge-new"><i class="fa-solid fa-circle fa-2xs me-1"></i>En línea</span>
+                        <img src="fotos/guessthemass.jpg" class="project-cover" alt="Capturas del juego Guess the Mass">
+                        <div class="project-body flex-grow-1">
+                            <h5>Guess the Mass</h5>
+                            <p>Juego web en español e inglés para adivinar cuánto pesan casi 500 animales, objetos y vehículos. Lanzado y en línea en guessthemass.com.</p>
+                            <div class="chips mb-3"><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Node.js</span><span class="tag">SEO</span></div>
+                            <button class="button mt-auto" data-bs-toggle="modal" data-bs-target="#modal-guessthemass">Ver detalles</button>
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Cars Meeting -->
                 <div class="col-md-6 col-lg-4 project-item reveal" data-category="web movil" id="carsmeeting">
@@ -161,6 +175,52 @@
         </div>
 
         <!-- ============ Modales ============ -->
+
+        <div class="modal fade" id="modal-guessthemass" tabindex="-1" aria-labelledby="t-guessthemass" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <img src="fotos/guessthemass.jpg" class="modal-cover" alt="">
+                    <div class="modal-header">
+                        <h5 class="modal-title titulos" id="t-guessthemass">Guess the Mass</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><b>Guess the Mass</b> es un juego web gratuito, en español e inglés, en el que hay que adivinar
+                            cuánto pesan casi 500 animales, objetos y vehículos. Lo he ideado, lanzado y promocionado yo;
+                            el código se ha desarrollado con ayuda de IA (Claude Code), con mis indicaciones, revisión y
+                            pruebas.</p>
+                        <h6>El juego</h6>
+                        <ul>
+                            <li>Dos modos de 10 rondas: <b>«¿Cuánto pesa?»</b> (regla logarítmica) y <b>«¿Cuál pesa más?»</b> (balanza).</li>
+                            <li>Puntuación logarítmica: equivocarse por el doble cuenta igual con una hormiga que con un elefante.</li>
+                            <li>488 objetos con descripción y dato curioso en los dos idiomas.</li>
+                            <li>Reto diario, rankings mundial y por país, desafíos por enlace y salas privadas de hasta 8 personas.</li>
+                            <li>Cuentas sin contraseña con código de recuperación y avatar con piezas desbloqueables.</li>
+                        </ul>
+                        <h6>Cómo está hecho</h6>
+                        <ul>
+                            <li><b>Frontend:</b> JavaScript sin frameworks, SVG, Web Audio API, diseño adaptable y accesible.</li>
+                            <li><b>Backend:</b> API en PHP + MySQL que recalcula las puntuaciones en el servidor para evitar trampas.</li>
+                            <li><b>SEO:</b> generador en Node.js de unas 2.500 páginas estáticas bilingües, con datos estructurados y mapa del sitio.</li>
+                            <li><b>Distribución:</b> versiones adaptadas para CrazyGames, itch.io, GameDistribution y GamePix.</li>
+                            <li><b>Pruebas:</b> extremo a extremo con Playwright y pruebas de la API.</li>
+                            <li><b>Despliegue:</b> publicación automática en Cloudflare desde GitHub.</li>
+                        </ul>
+                        <h6>Lanzamiento</h6>
+                        <ul>
+                            <li>Promoción en comunidades de Reddit y mejoras a partir de los comentarios de los jugadores, a menudo el mismo día.</li>
+                            <li>En las primeras semanas, las impresiones diarias en Google pasaron de unas 240 a más de 650.</li>
+                        </ul>
+                        <h6>Tecnologías</h6>
+                        <div class="chips mb-3"><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Node.js</span><span class="tag">Playwright</span><span class="tag">Cloudflare</span><span class="tag">SEO</span><span class="tag">Claude Code</span></div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="https://guessthemass.com" target="_blank" rel="noopener" class="btn-main text-decoration-none">Jugar ahora <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a>
+                            <a href="https://github.com/JoseVicenteAlandi/guess-the-mass" target="_blank" rel="noopener" class="btn btn-outline-secondary" style="border-radius:10px;padding:.7rem 1.4rem;font-weight:600"><i class="fa-brands fa-github me-1"></i> Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <div class="modal fade" id="modal-carsmeeting" tabindex="-1" aria-labelledby="t-carsmeeting" aria-hidden="true">
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
